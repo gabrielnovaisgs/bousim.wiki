@@ -31,11 +31,15 @@ Requisitos que eu imagino (enquanto escrevo estou divdindo pelas entidades que e
 - Uma transação ou sub-transação pode possuir categorias
 - Existem categorias pré definidas, mas uma conta pode criar categorias personalizadas
 
-**Orçamento**
-- Uma conta pode gerar um orcamento por categoria
+**Orcamento**
+- Uma conta pode gerar um orçamento por categoria
 - Uma conta pode ter orçamentos pessoais e compartilhados
-- O dono do orcamento que pode edita-lo
-- um orcamento possui os seguit
+- O dono do orçamento que pode edita-lo
+- o orçamento reseta todo periodo de mês
+- um orçamento possui os seguites metadados
+    - Nome do orçamento
+    - categoria
+    - Valor do orçamento
 
 **Relatório**
 - Um relatório pode ser gerado com base em periodos definidos pelo usuario
@@ -45,9 +49,10 @@ Requisitos que eu imagino (enquanto escrevo estou divdindo pelas entidades que e
     - Pessoa (quem esta devendo)
     - orcamento
 
+**Objetivo** (a se pensar em como fazer isso ainda)
+- Toda conta pode ter um objetivo pessoal
+- Um objetivo pode ser compartilhado
+- Um Objetivo pode virar uma categoria
 
-
-
- 
 
 Com isso comecei a pensar um pouco na arquitetura e nas entidades do bousim
